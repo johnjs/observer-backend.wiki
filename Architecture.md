@@ -1,5 +1,3 @@
-# Architecture
-
 ## Project
 ![](https://drive.google.com/open?id=0ByonqCYRcUbwNDdtUlF1YllRS0E)
 
