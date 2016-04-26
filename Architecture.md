@@ -1,5 +1,5 @@
 ## Project
-![](https://drive.google.com/open?id=0ByonqCYRcUbwNDdtUlF1YllRS0E)
+[[/architecture_images/project_architecture.png]]
 
 ## Scrapers
-![](https://drive.google.com/open?id=0ByonqCYRcUbwTVBmb0t2MjM1aWs)
+[[/architecture_images/scraper_architecture.png]]
